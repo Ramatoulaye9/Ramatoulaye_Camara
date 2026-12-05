@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Ramatoulaye Camara – Développeuse Frontend",
+    "description": "Portfolio de Ramatoulaye Camara, développeuse Frontend passionnée par le design et les expériences digitales soignées."
+  },
+
+  "nav": {
+    "works": "Réalisations",
+    "what": "Ce que je crée",
+    "about": "À propos",
+    "path": "Parcours",
+    "tools": "Outils",
+    "contact": "Me contacter"
+  },
+
+  "hero": {
+    "greeting": "Bonjour, je suis Ramatoulaye Camara.",
+    "titleBefore": "J'aime imaginer de ",
+    "titleAccent": "belles choses",
+    "titleAfter": " et leur donner vie.",
+    "description": "Je suis développeuse Frontend, passionnée par le design et la création d'expériences digitales soignées. De la conception de maquettes sur Figma à leur transformation en prototypes interactifs et en sites web fonctionnels avec HTML, CSS, JavaScript et React, j'aime chaque étape du processus créatif.",
+    "ctaPrimary": "Découvrir mes projets",
+    "ctaSecondary": "Me contacter",
+    "signature": ["Imaginer.", "Concevoir.", "Donner vie."],
+    "avatarAlt": "Illustration de Ramatoulaye au travail devant son ordinateur",
+    "notes": {
+      "code": "et du code",
+      "site": "un site vivant !",
+      "sketch": "d'abord, un croquis…",
+      "prototype": "puis un prototype…"
+    }
+  },
+
+  "works": {
+    "note": "(une sélection de projets)",
+    "titleBefore": "Mes ",
+    "titleAccent": "réalisations",
+    "titleAfter": "",
+    "subtitle": "Une sélection de projets que j'ai conçus et développés.",
+    "description": "Chaque projet est une occasion d'explorer des idées, de résoudre des problèmes et de créer quelque chose d'utile. Voici quelques réalisations qui illustrent mon travail en design et en développement web.",
+    "labels": {
+      "role": "Mon rôle",
+      "tech": "Technologies",
+      "viewSite": "Voir le site",
+      "github": "GitHub",
+      "viewFigma": "Voir le design Figma",
+      "toFill": "[à compléter]",
+      "linkToAdd": "[lien à ajouter]",
+      "screenshotToAdd": "[capture d'écran à ajouter]"
+    },
+    "projects": {
+      "sakinasFinds": {
+        "name": "Sakina's Finds",
+        "description": "Boutique en ligne de livres islamiques, d'accessoires et de planners, basée à Conakry.",
+        "role": "Conception & développement"
+      },
+      "portfolio": {
+        "name": "Mon Portfolio",
+        "description": "Mon espace présentant mes projets, mon parcours et mes compétences en design et développement.",
+        "role": "Conception & développement"
+      },
+      "monStudioWeb": {
+        "name": "Mon Studio Web",
+        "description": "Mon studio de création de sites web pour les entreprises, commerces et individus, de l'idée jusqu'à la mise en ligne.",
+        "role": "Fondatrice : conception, direction du projet & mise en ligne"
+      },
+      "next": {
+        "title": "Un prochain projet à venir…?",
+        "placeholder": "[Nom du projet] · [Description, rôle et technologies à ajouter]"
+      }
+    }
+  },
+
+  "what": {
+    "note": "(trois façons de donner vie aux idées)",
+    "titleBefore": "Ce que j'aime ",
+    "titleAccent": "créer",
+    "titleAfter": "",
+    "items": [
+      {
+        "title": "UI Design",
+        "text": "Conception de maquettes et d’interfaces sur Figma particulièrement pour les mises en page, les couleurs et la typographie."
+      },
+      {
+        "title": "Figma to React",
+        "text": "Transformation de maquettes et prototypes UI en interfaces React fonctionnelles, propres et responsives."
+      },
+      {
+        "title": "Website Design & Development",
+        "text": "Création de sites web modernes adaptés aux besoins des entreprises, de l'idée initiale jusqu'à la mise en ligne."
+      }
+    ]
+  },
+
+  "about": {
+    "note": "(un peu plus sur moi)",
+    "titleBefore": "Au-delà du code, ",
+    "titleAccent": "le plaisir de créer.",
+    "titleAfter": "",
+    "paragraphs": [
+      "J'ai toujours été attirée par le design, les belles choses et ces petits détails qui rendent une expérience particulière.",
+      "J'aime explorer des idées, jouer avec les mises en page, les couleurs et la typographie, puis leur donner forme à travers des maquettes sur Figma.",
+      "Mais ce que j'aime encore davantage, c'est voir ces créations prendre vie. Transformer une maquette statique en prototype interactif, puis en un site web pleinement fonctionnel, est l'une des parties les plus gratifiantes de mon travail.",
+      "Pour moi, le design et le développement ne sont pas deux univers opposés. Ce sont deux processus créatifs qui se complètent merveilleusement."
+    ],
+    "photoToAdd": "[photo à ajouter]",
+    "caption": "[légende]"
+  },
+
+  "path": {
+    "note": "(expérience & formation)",
+    "titleBefore": "Mon ",
+    "titleAccent": "parcours",
+    "titleAfter": "",
+    "education": {
+      "label": "Formation",
+      "school": "Keyce Academy",
+      "city": "Conakry, Guinée",
+      "degree": "Licence en Développement Web",
+      "placeLabel": "Lieu",
+      "datesLabel": "Dates",
+      "dates": "2021 – 2025",
+      "photos": ["Semaines intensives", "Remise de diplôme", "Projet réalisé"],
+      "programLabel": "Au programme",
+      "years": [
+        {
+          "label": "1·2",
+          "title": "Informatique générale",
+          "text": "Développement logiciel, réseaux et cybersécurité."
+        },
+        {
+          "label": "3",
+          "title": "Spécialisation en Développement Web",
+          "text": "Trois années de formation en informatique, avec une spécialisation en développement web en dernière année."
+        }
+      ]
+    },
+    "experience": {
+      "label": "Expérience professionnelle",
+      "roleBefore": "Développeuse Frontend ",
+      "roleAccent": "Junior",
+      "roleAfter": "",
+      "company": "Petit Cœur Technologie SARL",
+      "dates": "Août 2025 – Octobre 2026",
+      "missions": [
+        "Développement d'une plateforme web, du test jusqu'à la mise sur le marché.",
+        "Conception de maquettes UI sur Figma et transformation en interfaces React fonctionnelles et responsives.",
+        "Intégration d'API et déploiement des applications sur Render.",
+        "Accompagnement de stagiaires dans leurs tâches de développement.",
+        "Usage avancé de l'IA (Claude) dans mon quotidien de développement."
+      ],
+      "earlierLabel": "Expériences précédentes",
+      "earlier": [
+        { "period": "Juil. 2025", "title": "Stagiaire en développement web", "company": "Orange Guinée", "points": [
+          "Refonte d'une application interne : transformation d'un design existant en interfaces React, TypeScript et Tailwind CSS.",
+          "Intégration avec un backend cloné via Docker et authentification avec Keycloak.",
+          "Suivi des tâches avec Jira, recherches techniques, réunions et rapport quotidien au chef de division et au maître de stage."
+        ] },
+        { "period": "Mars – Juin 2025", "title": "Designer freelance", "company": "", "text": "Conception d'une application mobile et de deux tableaux de bord sur Figma, avec plusieurs itérations." },
+        { "period": "Juil. – Sept. 2024", "title": "Stagiaire en développement web", "company": "Petit Cœur Technologie", "points": [
+          "Projet d'entreprise en équipe front/back, organisé en Agile/Scrum avec suivi des tâches sur Trello.",
+          "Développement du site et d'une partie du dashboard avec un autre développeur, tests des endpoints avec Postman avant intégration.",
+          "Déploiement des applications sur Render.",
+          "Projet de validation : portfolio full-stack (React, Node.js, Express, MongoDB) avec connexion et gestion des formations, expériences et langues."
+        ], "projectKey": "portfolioStage", "projectLinkLabel": "Voir le portfolio" },
+        { "period": "Sept. – Oct. 2023", "title": "Stagiaire en développement web", "company": "Orange Guinée", "points": [
+          "Première immersion professionnelle : initiation à JavaScript puis à React, en complétant avec de l'autoformation.",
+          "Deux projets : Fox (films et séries récents via l'API TMDB, avec axios) et Color-Picker (copie du code couleur au clic, confettis, message aléatoire).",
+          "Réunions d'équipe et point oral chaque matin : ce qui est fait, ce qui reste à faire, les blocages."
+        ], "projectKey":["ProjetFox","ProjetColorPicker"], "projectLinkLabel": "Voir le projet"}
+      ]
+    },
+    "complement": {
+      "label": "Formation complémentaire",
+      "school": "IPM",
+      "dates": "Nov. 2022 – Fév. 2023",
+      "title": "Bureautique et anglais",
+      "text": "Formation de trois mois : saisie au clavier avec TapTouch, Word, Excel et cours d'anglais."
+    },
+    "today": "aujourd'hui !"
+  },
+
+  "toolkit": {
+    "note": "(ma boîte à outils)",
+    "titleBefore": "Les outils qui donnent ",
+    "titleAccent": "vie",
+    "titleAfter": " à mes idées.",
+    "groups": {
+      "frontend": "Frontend",
+      "design": "Design",
+      "workflow": "Tools & Workflow",
+      "additional": "Additional Knowledge"
+    },
+    "additionalHint": "…que j'explore aussi"
+  },
+
+  "learning": {
+    "note": "(la curiosité avant tout)",
+    "titleBefore": "Toujours apprendre, ",
+    "titleAccent": "toujours évoluer.",
+    "titleAfter": "",
+    "paragraphs": [
+      "Je suis convaincue que l'évolution passe par la curiosité et l'apprentissage continu.",
+      "Je reviens aux fondamentaux, je prends le temps de concevoir avant de coder et je construis mes propres projets pour progresser en pratiquant.",
+      "Je reste ouverte à la découverte de nouvelles technologies, de meilleures méthodes de travail et de nouveaux défis."
+    ],
+    "cardTitle": "En ce moment, j'explore",
+    "cardItems": [
+      "Mon anglais professionnel, à l'écrit comme à l'oral",
+      "Next.js",
+      "La maquette avant la réalisation"
+    ]
+  },
+
+  "contact": {
+    "note": "(discutons)",
+    "titleBefore": "Et si nous ",
+    "titleAccent": "donnions vie",
+    "titleAfter": " à votre prochaine idée ?",
+    "text": "Que vous ayez un projet de site web, une maquette à concrétiser ou une équipe à renforcer, je serais ravie d'échanger avec vous. Je suis ouverte aux missions freelance comme aux postes, de préférence à distance.",
+    "cta": "Travaillons ensemble",
+    "email": "Email",
+    "emailToAdd": "[adresse e-mail à ajouter]",
+    "linkedin": "LinkedIn",
+    "linkedinToAdd": "[lien LinkedIn à ajouter]",
+    "github": "GitHub",
+    "githubToAdd": "[lien GitHub à ajouter]"
+  },
+
+  "footer": {
+    "rights": "© 2026 Ramatoulaye Camara",
+    "signature": "Imaginer. Concevoir. Donner vie."
+  }
+}

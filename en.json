@@ -1,0 +1,234 @@
+{
+  "meta": {
+    "title": "Ramatoulaye Camara – Frontend Developer",
+    "description": "Portfolio of Ramatoulaye Camara, a Frontend Developer passionate about design and polished digital experiences."
+  },
+
+  "nav": {
+    "works": "Works",
+    "what": "What I create",
+    "about": "About",
+    "path": "Journey",
+    "tools": "Tools",
+    "contact": "Contact me"
+  },
+
+  "hero": {
+    "greeting": "Hello, I'm Ramatoulaye Camara.",
+    "titleBefore": "I love imagining ",
+    "titleAccent": "beautiful things",
+    "titleAfter": " and bringing them to life.",
+    "description": "I'm a Frontend developer passionate about design and the creation of polished digital experiences. From designing mockups in Figma to turning them into interactive prototypes and functional websites with HTML, CSS, JavaScript and React, I love every step of the creative process.",
+    "ctaPrimary": "Discover my projects",
+    "ctaSecondary": "Contact me",
+    "signature": ["Imagine.", "Design.", "Bring to life."],
+    "avatarAlt": "Illustration of Ramatoulaye working at her computer",
+    "notes": {
+      "code": "and code",
+      "site": "a living website!",
+      "sketch": "first, a sketch…",
+      "prototype": "then a prototype…"
+    }
+  },
+
+  "works": {
+    "note": "(a selection of projects)",
+    "titleBefore": "Selected ",
+    "titleAccent": "works",
+    "titleAfter": "",
+    "subtitle": "A selection of projects I designed and developed.",
+    "description": "Every project is an opportunity to explore ideas, solve problems and create something useful. Here are a few projects that showcase my work in design and web development.",
+    "labels": {
+      "role": "My role",
+      "tech": "Technologies",
+      "viewSite": "View site",
+      "github": "GitHub",
+      "viewFigma": "View Figma design",
+      "toFill": "[to be completed]",
+      "linkToAdd": "[link to add]",
+      "screenshotToAdd": "[screenshot to add]"
+    },
+    "projects": {
+      "sakinasFinds": {
+        "name": "Sakina's Finds",
+        "description": "Online store for Islamic books, accessories and planners, based in Conakry.",
+        "role": "Design & development"
+      },
+      "portfolio": {
+        "name": "My Portfolio",
+        "description": "My space showcasing my projects, my journey and my design and development skills.",
+        "role": "Design & development"
+      },
+      "monStudioWeb": {
+        "name": "My Web Studio",
+        "description": "My website creation studio for businesses, shops and individuals, from the initial idea to going live.",
+        "role": "Founder: design, project direction & deployment"
+      },
+      "next": {
+        "title": "Another project coming soon…",
+        "placeholder": "[Project name] · [Description, role and technologies to add]"
+      }
+    }
+  },
+
+  "what": {
+    "note": "(three ways to bring ideas to life)",
+    "titleBefore": "What I love to ",
+    "titleAccent": "create",
+    "titleAfter": "",
+    "items": [
+      {
+        "title": "UI Design",
+        "text": "Designing mockups and interfaces in Figma, especially layouts, colors and typography."
+      },
+      {
+        "title": "Figma to React",
+        "text": "Turning UI mockups and prototypes into functional, clean and responsive React interfaces."
+      },
+      {
+        "title": "Website Design & Development",
+        "text": "Creating modern websites tailored to business needs, from the initial idea to going live."
+      }
+    ]
+  },
+
+  "about": {
+    "note": "(a little more about me)",
+    "titleBefore": "Beyond code, ",
+    "titleAccent": "the joy of creating.",
+    "titleAfter": "",
+    "paragraphs": [
+      "I've always been drawn to design, beautiful things and those small details that make an experience special.",
+      "I love exploring ideas, playing with layouts, colors and typography, then giving them shape through mockups in Figma.",
+      "But what I love even more is seeing these creations come to life. Turning a static mockup into an interactive prototype, and then into a fully functional website, is one of the most rewarding parts of my work.",
+      "To me, design and development aren't opposing worlds. They are two creative processes that complement each other beautifully."
+    ],
+    "photoToAdd": "[photo to add]",
+    "caption": "[caption]"
+  },
+
+  "path": {
+    "note": "(experience & education)",
+    "titleBefore": "My ",
+    "titleAccent": "journey",
+    "titleAfter": "",
+    "education": {
+      "label": "Education",
+      "school": "Keyce Academy",
+      "city": "Conakry, Guinea",
+      "degree": "Bachelor's Degree in Web Development",
+      "placeLabel": "Location",
+      "datesLabel": "Dates",
+      "dates": "2021 – 2025",
+      "photos": ["Intensive week", "Graduation day", "Finished project"],
+      "programLabel": "The curriculum",
+      "years": [
+        {
+          "label": "1·2",
+          "title": "General IT studies",
+          "text": "Software development, networking and cybersecurity."
+        },
+        {
+          "label": "3",
+          "title": "Specialization in Web Development",
+          "text": "Three years of training in Information Technology, with a specialization in Web Development during the final year."
+        }
+      ]
+    },
+    "experience": {
+      "label": "Professional experience",
+      "roleBefore": "Junior ",
+      "roleAccent": "Frontend",
+      "roleAfter": " Developer",
+      "company": "Petit Cœur Technologie SARL",
+      "dates": "August 2025 – October 2026",
+      "missions": [
+        "Developed a web platform, from testing through to market launch.",
+        "Designed UI mockups in Figma and turned them into functional, responsive React interfaces.",
+        "Integrated APIs and deployed applications on Render.",
+        "Supported interns in their development tasks.",
+        "Made advanced use of AI (Claude) in my daily development work."
+      ],
+      "earlierLabel": "Earlier experience",
+      "earlier": [
+        { "period": "Jul. 2025", "title": "Web development intern", "company": "Orange Guinée", "points": [
+          "Redesign of an internal application: turning an existing design into React, TypeScript and Tailwind CSS interfaces.",
+          "Integration with a backend cloned through Docker, with authentication handled by Keycloak.",
+          "Task tracking with Jira, technical research, team meetings and a daily report to the division head and my supervisor."
+        ] },
+        { "period": "Mar – Jun 2025", "title": "Freelance Designer", "company": "", "text": "Designed a mobile app and two dashboards in Figma, with several design iterations." },
+        { "period": "Jul. – Sep. 2024", "title": "Web development intern", "company": "Petit Cœur Technologie", "points": [
+          "Company project built by a frontend and backend team, organized with Agile/Scrum and tracked on Trello.",
+          "Development of the website and part of the dashboard with another developer, with endpoint testing in Postman before integration.",
+          "Deployment of the applications on Render.",
+          "Validation project: a full-stack portfolio (React, Node.js, Express, MongoDB) with login and management of education, experience and languages."
+        ], "projectKey": "portfolioStage", "projectLinkLabel": "View portfolio" },
+        { "period": "Sep. – Oct. 2023", "title": "Web development intern", "company": "Orange Guinée", "points": [
+          "First professional experience: learning JavaScript, then React, guided by my supervisor and through self-study.",
+          "Two projects: Fox (recent movies and series from the TMDB API, with axios) and Color-Picker (click to copy a color code, with confetti and a random message).",
+          "Team meetings and a short oral update every morning: what is done, what is next, and any blockers."
+        ], "projectKey":["ProjetFox","ProjetColorPicker"], "projectLinkLabel": "View project" }
+      ]
+    },
+    "complement": {
+      "label": "Additional training",
+      "school": "IPM",
+      "dates": "Nov 2022 – Feb 2023",
+      "title": "Office Computing and English",
+      "text": "Three-month course covering touch typing with TapTouch, Word, Excel and English classes."
+    },
+    "today": "today!"
+  },
+
+  "toolkit": {
+    "note": "(my toolbox)",
+    "titleBefore": "The tools that bring my ideas to ",
+    "titleAccent": "life",
+    "titleAfter": ".",
+    "groups": {
+      "frontend": "Frontend",
+      "design": "Design",
+      "workflow": "Tools & Workflow",
+      "additional": "Additional Knowledge"
+    },
+    "additionalHint": "…that I'm also exploring"
+  },
+
+"learning": {
+  "note": "(curiosity first)",
+  "titleBefore": "Always learning, ",
+  "titleAccent": "always growing.",
+  "titleAfter": "",
+  "paragraphs": [
+    "I truly believe that growth comes from curiosity and continuous learning.",
+"I'm going back to the fundamentals, taking the time to design before I code, and building my own projects to improve by practicing.",
+    "I remain open to discovering new technologies, better ways of working and new challenges."
+  ],
+  "cardTitle": "Currently exploring",
+  "cardItems": [
+"My professional English, written and spoken",
+  "Next.js",
+  "Designing before building"
+  ]
+},
+
+  "contact": {
+    "note": "(let's talk)",
+    "titleBefore": "What if we brought your next idea ",
+    "titleAccent": "to life",
+    "titleAfter": "?",
+    "text": "Whether you have a website project, a mockup to bring to life, or a team to strengthen, I'd be delighted to talk with you. I'm open to freelance work as well as full-time roles, preferably remote.",
+    "cta": "Let's work together.",
+    "email": "Email",
+    "emailToAdd": "[email address to add]",
+    "linkedin": "LinkedIn",
+    "linkedinToAdd": "[LinkedIn link to add]",
+    "github": "GitHub",
+    "githubToAdd": "[GitHub link to add]"
+  },
+
+  "footer": {
+    "rights": "© 2026 Ramatoulaye Camara",
+    "signature": "Imagine. Design. Bring to life."
+  }
+}

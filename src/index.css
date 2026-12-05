@@ -1,0 +1,119 @@
+/* =====================================================================
+   index.css : styles globaux du portfolio (Tailwind v4)
+   Les couleurs, polices et tailles de texte sont définies ICI, une seule fois,
+   puis utilisées partout avec des classes (ex. bg-deep, font-hand, text-display).
+   ===================================================================== */
+@import "tailwindcss";
+
+:root {
+  /* Fond général de la page (même valeur que --color-light ci-dessous) */
+  --bg: #F7F3FF;
+  background: var(--bg);
+}
+
+/* ---------- Couleurs, polices : générées en classes Tailwind ---------- */
+@theme {
+  --color-deep: #45216F;     /* violet foncé : titres accentués, boutons, sections sombres */
+  --color-lavender: #E5D6FF; /* lavande : fonds de sections et de l'arche du Hero */
+  --color-medium: #B99AF7;   /* violet moyen : DÉCORATION seulement (étoiles, traits). Trop clair pour du texte */
+  --color-light: #F7F3FF;    /* quasi blanc violet : fond de la page, texte sur fond sombre */
+  --color-ink: #21152F;      /* presque noir : texte courant */
+
+  --font-serif: "Lora", serif;        /* titres et textes élégants (font-serif) */
+  --font-sans: "Inter", sans-serif;   /* texte courant (font-sans, par défaut) */
+  --font-hand: "Italianno", cursive;  /* notes manuscrites (font-hand) */
+}
+
+/* ---------- Styles de base appliqués à toute la page ---------- */
+@layer base {
+  /* Défilement doux quand on clique sur un lien d'ancre (#projets…) */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-light font-sans text-ink;
+    /* Filet de sécurité : rien ne doit jamais faire défiler la page horizontalement
+       (les animations déplacent des éléments hors de leur place au départ).
+       "clip" coupe sans créer de zone de défilement, donc la Navbar collante continue de fonctionner. */
+    overflow-x: clip;
+  }
+
+  /* Les sections ciblées par un lien d'ancre s'arrêtent un peu sous la Navbar collante,
+     sinon leur titre serait caché derrière elle. */
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  /* Si le visiteur préfère moins de mouvement, le défilement des ancres est instantané */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* =====================================================================
+   TAILLES DE TEXTE RESPONSIVES
+   Chaque utilitaire est UNE classe qui s'adapte seule à l'écran :
+   clamp(minimum, valeur fluide, maximum)
+     → sur petit écran la taille vaut le minimum,
+     → sur grand écran elle vaut le maximum,
+     → entre les deux elle grandit en douceur (vw = % de la largeur d'écran).
+   Plus besoin d'écrire "text-5xl md:text-7xl" dans chaque composant.
+   ===================================================================== */
+
+/* Grand titre de section et titre de la page d'accueil (h1 / h2) */
+@utility text-display {
+  font-size: clamp(2.5rem, 1.6rem + 4vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+/* Titre d'une carte / d'un projet (h3) */
+@utility text-heading {
+  font-size: clamp(1.75rem, 1.3rem + 2vw, 3rem);
+  line-height: 1.1;
+}
+
+/* Paragraphe d'introduction (sous un titre) */
+@utility text-lead {
+  font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.25rem);
+  line-height: 1.6;
+}
+
+/* Note manuscrite (utiliser avec font-hand) */
+@utility text-note {
+  font-size: clamp(1.5rem, 1.3rem + 1vw, 1.875rem);
+  line-height: 1.2;
+}
+
+/* Petite étiquette en majuscules : technologies, labels "Mon rôle"… */
+@utility text-eyebrow {
+  font-size: 0.75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* Bordure pointillée qui "marche" : à poser sur un <rect> SVG avec stroke-dasharray="10 8".
+   Le décalage de 18 = 10 + 8, la longueur d'un motif : la boucle est donc sans à-coup.
+   Coupée si le visiteur préfère moins de mouvement. */
+@keyframes marche-pointilles {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+@utility bordure-marche {
+  animation: marche-pointilles 1.4s linear infinite;
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* Gros numéros 01 / 02 / 03 */
+@utility text-index {
+  font-size: clamp(3.5rem, 3rem + 2vw, 4.5rem);
+  line-height: 1;
+}
