@@ -97,7 +97,7 @@ Le projet se déploie comme **Static Site**.
 
 ## Me contacter
 
-Je suis ouverte aux missions freelance comme aux postes, de préférence à distance. Si mon travail vous plaît ou si vous avez une idée à concrétiser, écrivez-moi :
+Je suis ouverte aux missions freelance comme aux postes. Si mon travail vous plaît ou si vous avez une idée à concrétiser, écrivez-moi :
 
 - Email : `ramatoulaye9@gmail.com`
 - LinkedIn : https://www.linkedin.com/in/ramatoulaye-camara-832022355
