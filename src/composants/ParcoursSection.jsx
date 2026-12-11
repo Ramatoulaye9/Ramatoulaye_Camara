@@ -22,6 +22,8 @@ import HandNote from "../animations/HandNote";
 import Reveal from "../animations/Reveal";
 import useIsDesktop from "../animations/useIsDesktop";
 import Remise from "../assets/remiseDiplome.jpeg"
+import Saramati from "../assets/Saramati.png"
+import SemaineIntensive from "../assets/SemaineIntensive.png"
 import portfolioStage from "../assets/portfolioStage.png"
 import ProjetFox from "../assets/ProjetFox.png"
 import ProjetColorpicker from "../assets/ProjetColorpicker.png"
@@ -34,9 +36,9 @@ import ProjetColorpicker from "../assets/ProjetColorpicker.png"
 // Les 3 cadres sont décalés pour ne jamais se cacher les légendes (un en haut à gauche,
 // un au milieu à droite, un en bas à gauche).
 const PHOTOS = [
-  { image: null, position: "left-0 top-0", angle: 4.33 },
-  { image: Remise, position: "left-[14.3125rem] top-44", angle: -5.48 },
-  { image: null, position: "bottom-0 left-0", angle: 3.18 },
+  { image: SemaineIntensive, position: "left-0 top-0", angle: 4.33 },
+  { image: Remise, position: "left-[51%] top-[26.7%]", angle: -5.48 },
+  { image: Saramati, position: "bottom-0 left-0", angle: 3.18 },
 ];
 
 // Le conteneur du collage ne fait que transmettre hidden/visible à ses enfants
@@ -55,9 +57,10 @@ const CERCLE = {
 const Polaroid = ({ photo, legende, index, zone, deplacable }) => (
   <motion.figure
     // absolute : placé dans le collage ; w-56 : largeur proche de la maquette
-    className={`absolute z-10 w-56 border-2 border-ink bg-white p-3 pb-2 shadow-[8px_8px_0_var(--color-medium)] ${photo.position} ${
+    className={`absolute z-10 w-[46%] border-2 border-ink bg-white p-3 pb-2 shadow-[8px_8px_0_var(--color-medium)] ${photo.position} ${
       deplacable ? "cursor-grab" : ""
     }`}
+    style={{ containerType: "inline-size" }}
     variants={{
       // Départ : très haut, très penché, invisible. Arrivée : en place, à son angle.
       hidden: { opacity: 0, y: -280, rotate: photo.angle - 25 },
@@ -108,7 +111,10 @@ const Polaroid = ({ photo, legende, index, zone, deplacable }) => (
         <LuImage aria-hidden="true" className="h-8 w-8 text-medium" />
       )}
     </div>
-    <figcaption className="mt-2 whitespace-nowrap text-center font-hand text-[1.25rem] text-deep sm:text-[1.35rem]">
+    <figcaption
+      className="mt-2 whitespace-nowrap text-center font-hand text-deep"
+      style={{ fontSize: "clamp(0.8rem, 10.5cqw, 1.35rem)" }}
+    >
       {legende}
     </figcaption>
   </motion.figure>
@@ -122,11 +128,11 @@ const Polaroid = ({ photo, legende, index, zone, deplacable }) => (
     },
     ProjetFox:{
       image: ProjetFox,
-      url: "https://portfolio-frontend-ec7j.onrender.com"
+      url: ""
     },
     ProjetColorPicker:{
       image: ProjetColorpicker,
-      url: "https://portfolio-frontend-ec7j.onrender.com"
+      url: ""
     }
   }
   
@@ -198,7 +204,7 @@ const FriseExperiences = ({ label, etapes }) => {
       viewport={{ ...VIEWPORT, amount: 0.15 }}
       className="relative mt-6"
     >
-      {/* Le trait : left-1.25 (5 px) = au centre des pastilles (12 px de large). originY: 0 : il pousse vers le bas */}
+      {/* Le trait : left-1.25 (5 px) = au centre des pastilles (12 px de wide). originY: 0 : il pousse vers le bas */}
       <motion.span
         aria-hidden="true"
         variants={TRAIT}
@@ -492,19 +498,17 @@ const ParcoursSection = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ ...VIEWPORT, amount: 0.2 }}
-          className="relative mx-auto hidden h-152 w-full max-w-xl translate-x-44 lg:block lg:w-1/2"
+          className="relative hidden aspect-460/660 w-full max-w-115 lg:ml-auto lg:block lg:w-1/2"
         >
-          {/* Cercle plein lavande : assez grand pour former l'arrière-plan des polaroïds. */}
           <motion.div
             aria-hidden="true"
             variants={CERCLE}
-            className="absolute z-0 -right-5 top-4 h-116 w-116 rounded-full bg-lavender"
+            className="absolute left-[13%] top-[4%] z-0 aspect-square w-[112%] rounded-full bg-lavender"
           />
-          {/* Second cercle uniquement avec un contour noir, rapproché du premier. */}
           <motion.div
             aria-hidden="true"
             variants={CERCLE}
-            className="absolute z-0 -right-5 top-8 h-116 w-116 rounded-full border-2 border-ink"
+            className="absolute left-[15.5%] top-[7%] z-0 aspect-square w-[112%] rounded-full border-2 border-ink"
           />
           {PHOTOS.map((photo, i) => (
             <Polaroid
@@ -527,8 +531,8 @@ const ParcoursSection = () => {
         viewport={{ ...VIEWPORT, amount: 0.15 }}
         className="relative mx-auto mt-10 h-112 w-full max-w-md lg:hidden"
       >
-        <motion.div aria-hidden="true" variants={CERCLE} className="absolute inset-x-8 bottom-0 h-80 rounded-full bg-lavender" />
-        <motion.div aria-hidden="true" variants={CERCLE} className="absolute inset-x-8 bottom-0 h-80 rounded-full border-2 border-ink" />
+        <motion.div aria-hidden="true" variants={CERCLE} className="absolute inset-x-0 bottom-4 mx-auto aspect-square w-[85%] rounded-full bg-lavender" />
+        <motion.div aria-hidden="true" variants={CERCLE} className="absolute inset-x-0 bottom-0 mx-auto aspect-square w-[85%] rounded-full border-2 border-ink" />
         {PHOTOS.map((photo, i) => (
           <motion.figure
             key={i}

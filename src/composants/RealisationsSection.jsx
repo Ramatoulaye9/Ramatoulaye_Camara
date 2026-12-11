@@ -17,9 +17,12 @@ import AnimatedTitle from "../animations/AnimatedTitle";
 import HandNote from "../animations/HandNote";
 import Reveal from "../animations/Reveal";
 import Parallax from "../animations/Parallax";
-import Sakina from "../assets/sakinasFinds.png"
-import Studio from "../assets/monStudioWeb.png"
-import Portfolio from "../assets/Portfolio.png"
+import Sakina from "../assets/sakinasFinds.png";
+import Studio from "../assets/monStudioWeb.png";
+import Portfolio from "../assets/Portfolio.png";
+import Maquette from "../assets/ProjetMaquette.svg";
+import Crayon from "../assets/ProjetCrayon.svg";
+
 
 
 // Une carte de projet.
@@ -214,9 +217,9 @@ const PROJETS = [
     number: "02",
     url: "",
     label: "",
-    github: "",
-    figma: "",
-    tech: "React, Firebase, Vercel",
+    github: "https://github.com/Ramatoulaye9/Ramatoulaye_Camara.git",
+    figma: "https://www.figma.com/proto/83IDtG6VaImHhxifuPp0OA/Sans-titre?node-id=1-5&t=tM7d4E1r018Mkh92-1&scaling=scale-down&content-scaling=fixed&page-id=1%3A4&starting-point-node-id=1%3A5",
+    tech: "React, Vite, Tailwind CSS, Framer Motion",
     image: Portfolio,
     dark: true,
   },
@@ -268,35 +271,34 @@ const RealisationsSection = () => {
         ))}
       </div>
 
-      {/* ---------- Carte 04 : réservée au grand écran ; sur mobile elle prend trop de place pour un projet non renseigné ---------- */}
-      <div className="px-5 pb-12 sm:px-10 md:block md:pb-20 lg:px-20">
-        <Reveal
-          variant="zoom"
-          className="relative flex flex-col items-center gap-3 px-6 py-10 text-center text-deep"
-        >
-          {/* La bordure est un rectangle SVG pointillé animé (classe bordure-marche, dans index.css).
-              calc(100% - 2px) : le trait de 2px reste entièrement visible. */}
-          <svg
-            aria-hidden="true"
-            className="absolute inset-0 h-full w-full"
-          >
-            <rect
-              x="1"
-              y="1"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeDasharray="10 8"
-              className="bordure-marche"
-              style={{ width: "calc(100% - 2px)", height: "calc(100% - 2px)" }}
-            />
-          </svg>
-          <span className="font-serif text-index font-bold text-transparent [-webkit-text-stroke:2px_var(--color-deep)]">
-            04
-          </span>
-          <p className="font-hand text-note">{t.works.projects.next.title}</p>
-        </Reveal>
-      </div>
+     {/* ---------- Carte 04 : prochain projet ---------- */}
+<div className="px-5 pb-12 sm:px-10 md:pb-20 lg:px-20">
+  <Reveal
+    variant="zoom"
+    className="relative flex flex-col items-center justify-between gap-8 px-4 py-8 text-center text-deep sm:flex-row sm:gap-8 sm:px-6 sm:py-10"
+  >
+    <span
+      aria-hidden="true"
+      className="pointer-events-none absolute inset-0 border-2 border-dashed border-deep bordure-marche"
+    />
+
+    {/* Numéro + titre : le titre peut passer sur deux lignes, il ne déborde plus sur les images */}
+    <div className="flex min-w-0 items-center gap-3 sm:flex-1 sm:justify-start sm:text-left">
+      <span className="shrink-0 font-serif text-index font-bold text-transparent [-webkit-text-stroke:2px_var(--color-deep)]">
+        04
+      </span>
+      <p className="min-w-0 font-serif text-note text-deep">
+        {t.works.projects.next.title}
+      </p>
+    </div>
+
+    {/* Illustrations : jamais écrasées (shrink-0) */}
+    <div className="flex shrink-0 items-end justify-center gap-3 sm:gap-4">
+      <img src={Maquette} alt="Maquette" className="h-auto w-24 max-h-24 md:w-28 md:max-h-28 lg:w-36 lg:max-h-36" />
+      <img src={Crayon} alt="Crayon" className="h-auto w-14 max-h-20 md:w-16 md:max-h-24 lg:w-24 lg:max-h-28" />
+    </div>
+  </Reveal>
+</div>
     </section>
   );
 };

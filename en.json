@@ -120,7 +120,7 @@
       "placeLabel": "Location",
       "datesLabel": "Dates",
       "dates": "2021 – 2025",
-      "photos": ["Intensive week", "Graduation day", "Finished project"],
+      "photos": ["Intensive week", "Graduation day", "Annual project"],
       "programLabel": "The curriculum",
       "years": [
         {
@@ -207,7 +207,6 @@
   "cardTitle": "Currently exploring",
   "cardItems": [
 "My professional English, written and spoken",
-  "Next.js",
   "Designing before building"
   ]
 },

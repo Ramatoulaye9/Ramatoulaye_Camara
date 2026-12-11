@@ -12,6 +12,8 @@ Ce dépôt, c'est mon portfolio. Je l'ai pensé comme un petit espace à mon ima
 
 Frontend Developer portfolio presenting Ramatoulaye Camara's projects, journey, skills and ways of working. The website is built with React, Tailwind CSS and Motion, and is available in French and English.
 
+🌐 [View the portfolio](https://ramatoulaye-camara.vercel.app/)
+
 <!-- Fin du résumé anglais -->
 
 ## Pourquoi ce projet

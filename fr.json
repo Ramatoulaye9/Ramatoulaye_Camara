@@ -120,7 +120,7 @@
       "placeLabel": "Lieu",
       "datesLabel": "Dates",
       "dates": "2021 – 2025",
-      "photos": ["Semaines intensives", "Remise de diplôme", "Projet réalisé"],
+      "photos": ["Semaine intensive", "Remise de diplôme", "Projet annuel"],
       "programLabel": "Au programme",
       "years": [
         {
@@ -207,7 +207,6 @@
     "cardTitle": "En ce moment, j'explore",
     "cardItems": [
       "Mon anglais professionnel, à l'écrit comme à l'oral",
-      "Next.js",
       "La maquette avant la réalisation"
     ]
   },

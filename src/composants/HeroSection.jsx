@@ -17,6 +17,7 @@ import WebsiteElement from "../assets/WebsiteElement.png";
 import Imaginer from "../assets/Imaginer.png";
 import Concevoir from "../assets/Concevoir.png";
 import DonnerVie from "../assets/DonnerVie.png";
+import Croquis from "../assets/croquisDabord.svg"
 import {
   EASE,
   ITEM_HAUT,
@@ -240,6 +241,15 @@ const HeroSection = () => {
               <Arrow className="h-7 w-9 rotate-180" />
               <p className="font-hand text-note">{t.hero.notes.prototype}</p>
             </motion.div>
+
+            <motion.img
+              src={Croquis}
+              alt=""
+              aria-hidden="true"
+              draggable={false}
+              variants={note(1.45)}
+              className="pointer-events-none absolute left-[-3%] bottom-20 z-10 h-auto w-[20%]"
+            />
           </motion.div>
 
           <Reveal delay={0.7}>
@@ -395,6 +405,15 @@ const HeroSection = () => {
               </Parallax>
             </motion.div>
           </motion.div>
+
+          <motion.img
+            src={Croquis}
+            alt=""
+            aria-hidden="true"
+            draggable={false}
+            variants={note(1.45)}
+            className="pointer-events-none absolute left-[-4%] bottom-16 z-10 h-auto w-[18%]"
+          />
 
           {/* Annotations du bas : positionnées par rapport à la colonne.
               Elles arrivent après le reste : d'abord le croquis, puis le prototype. */}
