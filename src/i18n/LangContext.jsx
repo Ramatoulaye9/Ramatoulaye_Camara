@@ -1,10 +1,6 @@
 // =====================================================================
 // LangContext : la langue du site, gérée à UN SEUL endroit.
 //
-// Avant, chaque section avait son propre useState("fr") et son propre bouton :
-// cliquer sur EN ne changeait donc qu'une seule section. Maintenant, tout le
-// site lit la même langue via le hook useLang().
-//
 // STRUCTURE DES FICHIERS DE TEXTE (fr.json et en.json, à la racine) :
 //   meta      → titre et description de la page
 //   nav       → liens de la barre de navigation

@@ -65,7 +65,7 @@
         "role": "Project direction & deployment"
       },
       "next": {
-        "title": "Another project coming soon…",
+        "title": "Another project coming soon…?",
         "placeholder": "[Project name] · [Description, role and technologies to add]"
       }
     }
