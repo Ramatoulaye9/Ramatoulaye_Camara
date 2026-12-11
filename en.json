@@ -51,18 +51,18 @@
     "projects": {
       "sakinasFinds": {
         "name": "Sakina's Finds",
-        "description": "Online store for Islamic books, accessories and planners, based in Conakry.",
-        "role": "Design & development"
+        "description": "An online store, based in Conakry, offering Islamic books, accessories and planners, created to make these products more accessible. I developed its visual identity and built a platform where customers can explore products, place orders and track their purchases, while making store management easier.",
+        "role": "Owner & Development"
       },
       "portfolio": {
         "name": "My Portfolio",
-        "description": "My space showcasing my projects, my journey and my design and development skills.",
+        "description": "A personal portfolio designed to showcase my background, projects and approach to design and web development. It highlights my ability to turn ideas and visual concepts into functional web experiences.",
         "role": "Design & development"
       },
       "monStudioWeb": {
         "name": "My Web Studio",
-        "description": "My website creation studio for businesses, shops and individuals, from the initial idea to going live.",
-        "role": "Founder: design, project direction & deployment"
+        "description": "A web design and development platform for businesses, shops and independent professionals looking to establish their online presence. From initial concept to deployment, it offers tailored web solutions to support their goals and activities.",
+        "role": "Project direction & deployment"
       },
       "next": {
         "title": "Another project coming soon…",

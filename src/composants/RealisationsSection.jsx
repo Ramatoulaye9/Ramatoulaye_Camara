@@ -208,7 +208,7 @@ const PROJETS = [
     label: "sakinasfinds.com",
     github: "",
     figma: "",
-    tech: "React, Firebase, Vercel",
+    tech: "React, Firebase, Cloudinary, Vercel",
     image: Sakina,
     dark: false,
   },

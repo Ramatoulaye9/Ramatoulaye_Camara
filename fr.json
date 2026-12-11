@@ -51,18 +51,18 @@
     "projects": {
       "sakinasFinds": {
         "name": "Sakina's Finds",
-        "description": "Boutique en ligne de livres islamiques, d'accessoires et de planners, basée à Conakry.",
-        "role": "Conception & développement"
+        "description": "Une boutique en ligne de livres islamiques, d'accessoires et de planners, créée pour rendre ces produits plus accessibles. J'ai développé son identité visuelle et conçu une plateforme permettant aux clients de découvrir les produits, de passer commande et de suivre leurs achats, tout en facilitant la gestion de la boutique.",
+        "role": "Propriétaire & développement"
       },
       "portfolio": {
         "name": "Mon Portfolio",
-        "description": "Mon espace présentant mes projets, mon parcours et mes compétences en design et développement.",
+        "description": "Un portfolio personnel conçu pour présenter mon parcours, mes réalisations et mon approche du design et du développement web. Il met en lumière ma capacité à transformer des idées et des maquettes en expériences web concrètes.",
         "role": "Conception & développement"
       },
       "monStudioWeb": {
         "name": "Mon Studio Web",
-        "description": "Mon studio de création de sites web pour les entreprises, commerces et individus, de l'idée jusqu'à la mise en ligne.",
-        "role": "Fondatrice : conception, direction du projet & mise en ligne"
+        "description": "Une plateforme de création web destinée aux entreprises, commerces et indépendants souhaitant développer leur présence en ligne. De la conception à la mise en ligne, elle propose des solutions adaptées à leurs besoins.",
+        "role": "Direction du projet & mise en ligne"
       },
       "next": {
         "title": "Un prochain projet à venir…?",
